@@ -1,0 +1,30 @@
+@page "/LeadImages/{id:int}"
+@model LeadImagesModel
+@{
+    ViewData["Title"] = "Lead Images";
+}
+<link rel="stylesheet" href="~/style.css" />
+<h2>Lead Images</h2>
+<form method="post" enctype="multipart/form-data">
+    <input type="file" name="ImagesUpload" multiple accept="image/*" />
+    <button type="submit" class="btn">Upload</button>
+</form>
+@if (Model.Images.Count > 0)
+{
+    <div class="gallery">
+        @foreach (var img in Model.Images)
+        {
+            <div class="gallery-item">
+                <img src="@($"data:image/png;base64,{img.Base64Data}")" style="height:120px;" />
+                <form method="post" asp-page-handler="Delete" asp-route-imageId="@img.Id">
+                    <button type="submit" class="delete-btn">?</button>
+                </form>
+            </div>
+        }
+    </div>
+}
+@if (Model.Error != null)
+{
+    <div class="error">@Model.Error</div>
+}
+<a asp-page="/Index" class="btn btn-secondary">Back to Home</a>

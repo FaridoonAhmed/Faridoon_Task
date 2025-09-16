@@ -1,0 +1,14 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+<link rel="stylesheet" href="~/style.css" />
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+<div style="margin-top:2rem;text-align:center">
+    <a asp-page="/CustomerImages" asp-route-id="1" class="btn" style="margin-right:1rem">Customer Images</a>
+    <a asp-page="/LeadImages" asp-route-id="1" class="btn btn-secondary">Lead Images</a>
+</div>

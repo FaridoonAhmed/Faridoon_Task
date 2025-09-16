@@ -1,0 +1,81 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2 {
+    color: #222;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.5rem 1.2rem;
+    font-size: 1rem;
+    border-radius: 4px;
+    border: none;
+    background: #007bff;
+    color: #fff;
+    text-decoration: none;
+    cursor: pointer;
+    margin: 0.2rem 0.2rem;
+    transition: background 0.2s;
+}
+.btn:hover {
+    background: #0056b3;
+}
+
+.btn-secondary {
+    background: #6c757d;
+}
+.btn-secondary:hover {
+    background: #495057;
+}
+
+input[type="file"] {
+    margin: 0.5rem 0;
+}
+
+img {
+    border-radius: 6px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+form {
+    margin-bottom: 1rem;
+}
+
+.error {
+    color: #c00;
+    margin-top: 1rem;
+}
+
+.gallery {
+    display: flex;
+    gap: 10px;
+    margin: 1rem 0;
+}
+.gallery-item {
+    position: relative;
+    display: inline-block;
+}
+.delete-btn {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    background: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    color: #c00;
+    font-weight: bold;
+    font-size: 1rem;
+    line-height: 1;
+    box-shadow: 0 1px 4px #bbb;
+}
+.delete-btn:hover {
+    background: #f8d7da;
+}

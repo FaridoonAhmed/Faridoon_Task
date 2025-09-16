@@ -1,0 +1,30 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Loom</title>
+    <link rel="stylesheet" href="~/style.css" />
+</head>
+<body>
+    <header>
+        <nav style="background:#fff;border-bottom:1px solid #eee;padding:1rem 0;margin-bottom:2rem">
+            <div style="max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-between">
+                <a href="/Index" class="btn" style="font-weight:bold;font-size:1.2rem;background:none;color:#007bff">Loom</a>
+                <div>
+                    <a href="/Index" class="btn btn-secondary">Home</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div style="max-width:900px;margin:0 auto;">
+        <main role="main">
+            @RenderBody()
+        </main>
+    </div>
+    <footer style="border-top:1px solid #eee;text-align:center;padding:1rem 0;margin-top:2rem;color:#888">
+        &copy; 2025 - Loom
+    </footer>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
